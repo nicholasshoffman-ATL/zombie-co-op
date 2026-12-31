@@ -14,7 +14,7 @@ After that, double-click **Zombie game** on your desktop. New versions install t
 - **Wrong code or password?** Start **Zombie game** again and paste the right code. If you don't see a box for it, click **Change my code or name** in the first seconds.
 - **The game doesn't start any more?** Open the setup file again and click **Install the game again**. You keep your name, your code and your character.
 
-You need Windows 10 or 11, a real graphics card (GTX 1660 or better) and 6 GB of free space.
+You need Windows 10 or 11, a real graphics card (GTX 1660 or better) and 7 GB of free space.
 
 If your code starts with numbers, you also need [Tailscale](https://tailscale.com), a free app that connects you safely. The setup asks you before it installs it. You sign in to it and open the invite link you were sent.
 
